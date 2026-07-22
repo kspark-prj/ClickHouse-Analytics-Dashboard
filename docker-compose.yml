@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  clickhouse:
+    image: clickhouse/clickhouse-server:latest
+    container_name: clickhouse-learning
+    user: "0:0" 
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+    ulimits:
+      nofile:
+        soft: 262144
+        hard: 262144
+    environment:
+      - TZ=Asia/Seoul                
+      - CLICKHOUSE_USER=study
+      - CLICKHOUSE_PASSWORD=1234
+      - CLICKHOUSE_ACCESS_MANAGEMENT=1
+    volumes:
+      - ch_learning_volume:/var/lib/clickhouse
+    restart: always
+
+volumes:
+  ch_learning_volume:

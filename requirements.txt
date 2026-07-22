@@ -1,0 +1,12 @@
+# Streamlit 웹 대시보드 프레임워크
+streamlit>=1.30.0
+
+# ClickHouse 공식 고속 Python 커넥터 (HTTP 기반)
+clickhouse-connect>=0.7.0
+
+# 데이터 처리 및 조작을 위한 core 라이브러리
+pandas>=2.1.0
+numpy>=1.24.0
+
+# 대시보드 내 대화형 시각화 차트 생성을 위한 라이브러리
+plotly>=5.18.0
