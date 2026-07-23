@@ -19,6 +19,8 @@ Python의 대화형 웹 프레임워크인 **Streamlit**과 고속 데이터 처
 
 ---
 
+<img src="./main.png" width="800" height="300">
+
 ## ✨ 핵심 기능 및 PoC 목적
 
 ### 1. 1,000만 건 데이터 초고속 생성 (Sub-second 대용량 집계)
